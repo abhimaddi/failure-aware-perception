@@ -1,0 +1,263 @@
+{
+  "car": {
+    "ground_truth": 15,
+    "small_tp": 12,
+    "large_tp": 13,
+    "recovered": 2,
+    "lost": 1,
+    "small_recall": 0.8,
+    "large_recall": 0.8666666666666667
+  },
+  "debris": {
+    "ground_truth": 8,
+    "small_tp": 0,
+    "large_tp": 1,
+    "recovered": 1,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.125
+  },
+  "construction_vehicle": {
+    "ground_truth": 2,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.5,
+    "large_recall": 0.5
+  },
+  "truck": {
+    "ground_truth": 3,
+    "small_tp": 3,
+    "large_tp": 2,
+    "recovered": 0,
+    "lost": 1,
+    "small_recall": 1.0,
+    "large_recall": 0.6666666666666666
+  },
+  "bus": {
+    "ground_truth": 2,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.5,
+    "large_recall": 0.5
+  },
+  "cyclist": {
+    "ground_truth": 5,
+    "small_tp": 1,
+    "large_tp": 4,
+    "recovered": 3,
+    "lost": 0,
+    "small_recall": 0.2,
+    "large_recall": 0.8
+  },
+  "bollard": {
+    "ground_truth": 249,
+    "small_tp": 3,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 3,
+    "small_recall": 0.012048192771084338,
+    "large_recall": 0.0
+  },
+  "traffic_island": {
+    "ground_truth": 10,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "traffic_sign": {
+    "ground_truth": 55,
+    "small_tp": 4,
+    "large_tp": 1,
+    "recovered": 1,
+    "lost": 4,
+    "small_recall": 0.07272727272727272,
+    "large_recall": 0.01818181818181818
+  },
+  "traffic_light": {
+    "ground_truth": 7,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "traffic_cone": {
+    "ground_truth": 311,
+    "small_tp": 9,
+    "large_tp": 3,
+    "recovered": 3,
+    "lost": 9,
+    "small_recall": 0.028938906752411574,
+    "large_recall": 0.00964630225080386
+  },
+  "tricycle": {
+    "ground_truth": 6,
+    "small_tp": 2,
+    "large_tp": 3,
+    "recovered": 1,
+    "lost": 0,
+    "small_recall": 0.3333333333333333,
+    "large_recall": 0.5
+  },
+  "moped": {
+    "ground_truth": 77,
+    "small_tp": 40,
+    "large_tp": 60,
+    "recovered": 23,
+    "lost": 3,
+    "small_recall": 0.5194805194805194,
+    "large_recall": 0.7792207792207793
+  },
+  "barrier": {
+    "ground_truth": 88,
+    "small_tp": 9,
+    "large_tp": 4,
+    "recovered": 0,
+    "lost": 5,
+    "small_recall": 0.10227272727272728,
+    "large_recall": 0.045454545454545456
+  },
+  "stroller": {
+    "ground_truth": 5,
+    "small_tp": 1,
+    "large_tp": 3,
+    "recovered": 2,
+    "lost": 0,
+    "small_recall": 0.2,
+    "large_recall": 0.6
+  },
+  "motorcycle": {
+    "ground_truth": 3,
+    "small_tp": 3,
+    "large_tp": 2,
+    "recovered": 0,
+    "lost": 1,
+    "small_recall": 1.0,
+    "large_recall": 0.6666666666666666
+  },
+  "suitcace": {
+    "ground_truth": 3,
+    "small_tp": 3,
+    "large_tp": 2,
+    "recovered": 0,
+    "lost": 1,
+    "small_recall": 1.0,
+    "large_recall": 0.6666666666666666
+  },
+  "cart": {
+    "ground_truth": 8,
+    "small_tp": 3,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 3,
+    "small_recall": 0.375,
+    "large_recall": 0.0
+  },
+  "dog": {
+    "ground_truth": 1,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 1.0,
+    "large_recall": 1.0
+  },
+  "concrete_block": {
+    "ground_truth": 1,
+    "small_tp": 0,
+    "large_tp": 1,
+    "recovered": 1,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 1.0
+  },
+  "bicycle": {
+    "ground_truth": 19,
+    "small_tp": 3,
+    "large_tp": 10,
+    "recovered": 7,
+    "lost": 0,
+    "small_recall": 0.15789473684210525,
+    "large_recall": 0.5263157894736842
+  },
+  "traffic_box": {
+    "ground_truth": 1,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "dustbin": {
+    "ground_truth": 2,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "phone_booth": {
+    "ground_truth": 2,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "pedestrian": {
+    "ground_truth": 3,
+    "small_tp": 2,
+    "large_tp": 2,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.6666666666666666,
+    "large_recall": 0.6666666666666666
+  },
+  "basket": {
+    "ground_truth": 4,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "wheelchair": {
+    "ground_truth": 1,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 1.0,
+    "large_recall": 1.0
+  },
+  "chair": {
+    "ground_truth": 1,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "misc": {
+    "ground_truth": 1,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  }
+}

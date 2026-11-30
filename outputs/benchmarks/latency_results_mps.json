@@ -1,0 +1,70 @@
+{
+  "device": "mps",
+  "batch_size": 1,
+  "warmup": 20,
+  "images": 212,
+  "small_only": {
+    "images": 212,
+    "mean_ms": 8.916671251667276,
+    "median_ms": 8.941520936787128,
+    "std_ms": 0.3845014907392466,
+    "p95_ms": 9.332042187452316,
+    "p99_ms": 10.296730743721126,
+    "min_ms": 7.888125255703926,
+    "max_ms": 10.359958745539188,
+    "sequential_fps": 112.14947504238377
+  },
+  "large_only": {
+    "images": 212,
+    "mean_ms": 38.78731841994625,
+    "median_ms": 38.647521287202835,
+    "std_ms": 0.510241538691301,
+    "p95_ms": 39.55695992335677,
+    "p99_ms": 41.02818079292774,
+    "min_ms": 38.10104075819254,
+    "max_ms": 41.43291711807251,
+    "sequential_fps": 25.781622466732664
+  },
+  "adaptive": [
+    {
+      "images": 212,
+      "mean_ms": 13.38485084948534,
+      "median_ms": 11.179854162037373,
+      "std_ms": 7.225571036421606,
+      "p95_ms": 19.80721913278101,
+      "p99_ms": 51.05343158356845,
+      "min_ms": 10.332207195460796,
+      "max_ms": 60.21462474018335,
+      "sequential_fps": 74.71132934129415,
+      "target_budget": 0.1,
+      "threshold": 0.16126517560510362,
+      "escalation_fraction": 0.02830188679245283,
+      "heavyweight_calls": 6,
+      "mean_router_ms": 2.7661758677085055,
+      "speedup_vs_large": 2.8978521207382495,
+      "latency_reduction_vs_large": 0.654916828625043,
+      "cached_outcome_recall": 0.09728506787330317,
+      "matched_objects_cached": 86
+    },
+    {
+      "images": 212,
+      "mean_ms": 18.40691982750904,
+      "median_ms": 11.401333380490541,
+      "std_ms": 15.058607661727343,
+      "p95_ms": 52.22104368731379,
+      "p99_ms": 58.93883496522903,
+      "min_ms": 10.510041378438473,
+      "max_ms": 63.42133320868015,
+      "sequential_fps": 54.32739477169372,
+      "target_budget": 0.3,
+      "threshold": 0.0760574034981987,
+      "escalation_fraction": 0.16037735849056603,
+      "heavyweight_calls": 34,
+      "mean_router_ms": 2.5645060517456173,
+      "speedup_vs_large": 2.1072139599358075,
+      "latency_reduction_vs_large": 0.525439742231746,
+      "cached_outcome_recall": 0.10294117647058823,
+      "matched_objects_cached": 91
+    }
+  ]
+}

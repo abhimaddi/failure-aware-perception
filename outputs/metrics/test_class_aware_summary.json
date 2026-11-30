@@ -1,0 +1,23 @@
+{
+  "class_aware": true,
+  "confidence_threshold": 0.25,
+  "iou_threshold": 0.5,
+  "images": 212,
+  "ground_truth_objects": 35,
+  "small_tp": 16,
+  "large_tp": 20,
+  "small_recall": 0.45714285714285713,
+  "large_recall": 0.5714285714285714,
+  "both_detect": 14,
+  "recovered_objects": 6,
+  "lost_objects": 2,
+  "both_miss": 13,
+  "small_predictions": 1812,
+  "large_predictions": 2385,
+  "positive_gain_images": 6,
+  "zero_gain_images": 204,
+  "negative_gain_images": 2,
+  "mean_signed_gain": 0.018867924528301886,
+  "oracle_image_selection_recall": 0.6285714285714286,
+  "oracle_escalation_fraction": 0.02830188679245283
+}

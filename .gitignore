@@ -1,0 +1,52 @@
+# Python, environments and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+.codex/
+.agents/
+
+# Credentials and private machine information
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+hardware.txt
+
+# Source data and generated annotation/prediction records
+/data/*
+!/data/README.md
+/weights/
+/outputs/predictions/
+/outputs/models/
+/outputs/embeddings/*limit*
+
+# Generated models, duplicate snapshots and archives
+*.pt
+*.pth
+*.onnx
+*.engine
+*.joblib
+*.pkl
+*.pickle
+/experiments/
+*.zip
+*.tar
+*.tar.gz
+*.bak
+*.log
+
+# Keep reviewed numeric results and figures tracked for reproducibility.

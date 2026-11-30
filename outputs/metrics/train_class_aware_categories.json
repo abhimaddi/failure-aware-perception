@@ -1,0 +1,83 @@
+{
+  "car": {
+    "ground_truth": 51,
+    "small_tp": 37,
+    "large_tp": 37,
+    "recovered": 2,
+    "lost": 2,
+    "small_recall": 0.7254901960784313,
+    "large_recall": 0.7254901960784313
+  },
+  "bicycle": {
+    "ground_truth": 32,
+    "small_tp": 14,
+    "large_tp": 23,
+    "recovered": 9,
+    "lost": 0,
+    "small_recall": 0.4375,
+    "large_recall": 0.71875
+  },
+  "traffic_light": {
+    "ground_truth": 10,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "motorcycle": {
+    "ground_truth": 10,
+    "small_tp": 6,
+    "large_tp": 10,
+    "recovered": 4,
+    "lost": 0,
+    "small_recall": 0.6,
+    "large_recall": 1.0
+  },
+  "suitcace": {
+    "ground_truth": 6,
+    "small_tp": 1,
+    "large_tp": 5,
+    "recovered": 4,
+    "lost": 0,
+    "small_recall": 0.16666666666666666,
+    "large_recall": 0.8333333333333334
+  },
+  "truck": {
+    "ground_truth": 1,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 1.0,
+    "large_recall": 1.0
+  },
+  "bus": {
+    "ground_truth": 1,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 1.0,
+    "large_recall": 1.0
+  },
+  "pedestrian": {
+    "ground_truth": 6,
+    "small_tp": 2,
+    "large_tp": 2,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.3333333333333333,
+    "large_recall": 0.3333333333333333
+  },
+  "dog": {
+    "ground_truth": 3,
+    "small_tp": 0,
+    "large_tp": 2,
+    "recovered": 2,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.6666666666666666
+  }
+}

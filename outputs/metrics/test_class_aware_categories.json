@@ -1,0 +1,74 @@
+{
+  "car": {
+    "ground_truth": 12,
+    "small_tp": 9,
+    "large_tp": 11,
+    "recovered": 3,
+    "lost": 1,
+    "small_recall": 0.75,
+    "large_recall": 0.9166666666666666
+  },
+  "truck": {
+    "ground_truth": 2,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.5,
+    "large_recall": 0.5
+  },
+  "pedestrian": {
+    "ground_truth": 5,
+    "small_tp": 1,
+    "large_tp": 1,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.2,
+    "large_recall": 0.2
+  },
+  "suitcace": {
+    "ground_truth": 1,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "bicycle": {
+    "ground_truth": 8,
+    "small_tp": 4,
+    "large_tp": 6,
+    "recovered": 2,
+    "lost": 0,
+    "small_recall": 0.5,
+    "large_recall": 0.75
+  },
+  "traffic_light": {
+    "ground_truth": 4,
+    "small_tp": 0,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.0
+  },
+  "chair": {
+    "ground_truth": 2,
+    "small_tp": 0,
+    "large_tp": 1,
+    "recovered": 1,
+    "lost": 0,
+    "small_recall": 0.0,
+    "large_recall": 0.5
+  },
+  "bus": {
+    "ground_truth": 1,
+    "small_tp": 1,
+    "large_tp": 0,
+    "recovered": 0,
+    "lost": 1,
+    "small_recall": 1.0,
+    "large_recall": 0.0
+  }
+}

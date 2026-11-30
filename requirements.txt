@@ -1,0 +1,12 @@
+# Direct dependencies; see requirements-lock.txt for the recorded versions.
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+matplotlib
+torch
+torchvision
+ultralytics
+opencv-python
+tqdm
